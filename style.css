@@ -682,3 +682,80 @@ h2{
     font-size: 16px;
     font-weight: normal;
 }
+
+
+/* Banner */
+.all-product-section{
+    padding: 2rem 14px;
+}
+.banner-section {
+    background-image: url(./resources/Rectangle\ 1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* height: 50vh; */
+    width: 100%;
+    padding: 14rem 0 8rem;
+    position: relative;
+    border: 1px solid red;
+}
+
+.banner-container {
+    text-align: center;
+}
+
+.banner-container .hero-text {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.banner-container h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.banner-container .hero-description {
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.banner-container .hero-btn {
+    background-color: #B88E2F;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.banner-container .hero-btn:hover {
+    background-color: #9f7e2f;
+}
+
+/* filter section */
+.filter-section{
+    width: 100%;
+    padding: 0 14px;
+    background-color: #F9F1E7;
+    /* margin-bottom: 3rem; */
+}
+
+.filter-container{
+    width: 100%;
+    max-width: 1260px;
+    border: 1px solid green;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-controls{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
